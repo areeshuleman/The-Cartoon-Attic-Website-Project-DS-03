@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartoon Profiles</title>
+
+  <style>
+    /* ---- Page basics ---- */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.5;
+      background: #FFF3E6;   /* cream background */
+      color: #2B1A10;        /* dark brown text */
+    }
+    h1, h2 { font-family: "Arial Black", Arial, sans-serif; margin: 0 0 10px; }
+    h2 { color: #6750A4; }                 /* purple small headings */
+    h1 { font-size: 42px; }
+
+    /* ---- Header, menu and footer ---- */
+    header { background: #6B4226; color: #FFF3E6; padding: 16px 30px; font-size: 28px; font-weight: bold; }
+    nav { padding: 16px 30px; }
+    nav a {
+      display: inline-block;
+      background:#FFF3E6;
+      color: #2B1A10;
+      border: 3px solid #2B1A10;
+      border-radius: 10px;
+      padding: 6px 14px;
+      margin: 0 8px 8px 0;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 3px 3px 0 #2B1A10;
+    }
+    nav a.current { background: #E67E22; color: #2B1A10; }   /* the page you are on */
+    footer { background: #6B4226; color: #FFF3E6; padding: 24px 30px; }
+    footer p { margin: 0 0 6px; }
+
+    /* ---- Main area ---- */
+    main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+    .button {
+      display: inline-block;
+      background: #E67E22;   /* orange */
+      color: #2B1A10;
+      font-weight: bold;
+      text-decoration: none;
+      border: 4px solid #2B1A10;
+      border-radius: 14px;
+      padding: 12px 26px;
+      box-shadow: 5px 5px 0 #2B1A10;
+    }
+
+    /* ---- Cream boxes ---- */
+    .box {
+      background: #FFF3E6;
+      border: 4px solid #2B1A10;
+      border-radius: 16px;
+      box-shadow: 6px 6px 0 #2B1A10;
+      margin-bottom: 30px;
+      overflow: hidden;
+    }
+    .box-top { color: white; padding: 14px 20px; font-size: 26px; font-weight: bold; }
+    .box-body { padding: 16px 20px; }
+    .box-body p { margin: 0; }
+
+    /* ---- Colours for the box tops (from the palette) ---- */
+    .warm   { background: #6B4226; }                    /* warm brown */
+    .purple { background: #6750A4; }                    /* purple */
+    .dark   { background: #2B1A10; }                    /* dark brown */
+    .orange { background: #E67E22; color: #2B1A10; }    /* orange needs dark text */
+
+    /* ---- Character pictures ---- */
+    .box-body .line { margin: 0 0 16px; }
+    .faces { display: flex; flex-wrap: wrap; gap: 20px; }
+    .faces figure { margin: 0; width: 150px; text-align: center; }
+    .faces img {
+      display: block;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;          /* crops the picture to a neat square */
+      background: #EEEAF8;
+      border: 4px solid #2B1A10;
+      border-radius: 16px;
+      box-shadow: 4px 4px 0 #2B1A10;
+    }
+    .faces figcaption { margin-top: 8px; font-weight: bold; }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER: the website name -->
+  <header>The Cartoon Attic</header>
+
+  <!-- MENU: links between the two pages -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cartoon-profile.html" class="current">Cartoon Profiles</a>
+  </nav>
+
+  <main>
+    <h1>Cartoon Profiles</h1>
+    <p>Meet the main characters of each cartoon.</p>
+
+    <!-- Profile: Tom and Jerry -->
+    <div class="box">
+      <div class="box-top warm">1940: Tom and Jerry</div>
+      <div class="box-body">
+        <p class="line">MGM, made by William Hanna and Joseph Barbera.</p>
+        <div class="faces">
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\Tom ✨.jfif" alt="Tom"><figcaption>Tom</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\Jerry Mouse 🐭🤎.jfif" alt="Jerry"><figcaption>Jerry</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\Spike Bulldog.jfif" alt="Spike"><figcaption>Spike</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile: Scooby-Doo, Where Are You! -->
+    <div class="box">
+      <div class="box-top purple">1969: Scooby-Doo, Where Are You!</div>
+      <div class="box-body">
+        <p class="line">CBS, made by Hanna-Barbera.</p>
+        <div class="faces">
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\Scooby Doo.jfif" alt="Scooby-Doo"><figcaption>Scooby-Doo</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\817262663609434098.jfif" alt="Shaggy"><figcaption>Shaggy</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\Fred Jones _ Scooby Doo Movie Hollywood Animated.jfif" alt="Fred"><figcaption>Fred</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\122512052358318000.jfif" alt="Daphne"><figcaption>Daphne</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\593208582209924069.jfif" alt="Velma"><figcaption>Velma</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile: Dexter's Laboratory -->
+    <div class="box">
+      <div class="box-top dark">1996: Dexter's Laboratory</div>
+      <div class="box-body">
+        <p class="line">Cartoon Network, made by Genndy Tartakovsky.</p>
+        <div class="faces">
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 8.28.11 PM.jpeg" alt="Dexter"><figcaption>Dexter</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 8.28.14 PM (1).jpeg" alt="Dee Dee"><figcaption>Dee Dee</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 8.28.14 PM.jpeg" alt=><figcaption>Mandark</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile: Courage the Cowardly Dog -->
+    <div class="box">
+      <div class="box-top orange">1999: Courage the Cowardly Dog</div>
+      <div class="box-body">
+        <p class="line">Cartoon Network, made by John R. Dilworth.</p>
+        <div class="faces">
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 8.28.13 PM.jpeg" alt="Courage"><figcaption>Courage</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 8.28.16 PM.jpeg" alt="Muriel"><figcaption>Muriel</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 8.28.16 PM (1).jpeg" alt="Eustace"><figcaption>Eustace</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile: Mr. Bean -->
+    <div class="box">
+      <div class="box-top warm">1990: Mr. Bean</div>
+      <div class="box-body">
+        <p class="line">Cartoon Network., made by Atkinson and Richard Curtis.</p>
+        <div class="faces">
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\397724210851196413.jfif" alt="mr. bean"><figcaption>Mr. Bean</figcaption></figure>
+          <figure><img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\✨🧸.jfif" alt="The Teddy"><figcaption>The teddy</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link back to the home page -->
+    <a class="button" href="index.html">Back to Home</a>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>The Cartoon Attic</strong>, a class project by Ayesha Tariq, Areesh Ul Eman and Rameen Fatima.</p>
+    <p>Cartoon names belong to their owners. This is a non-commercial student project.</p>
+  </footer>
+
+</body>
+</html>

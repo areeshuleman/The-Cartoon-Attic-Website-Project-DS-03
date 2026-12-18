@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Cartoon Attic</title>
+
+  <style>
+    /* ---- Page basics ---- */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.5;
+      background: #FFF3E6;   /* cream background */
+      color: #2B1A10;        /* dark brown text */
+    }
+    h1, h2 { font-family: "Arial Black", Arial, sans-serif; margin: 0 0 10px; }
+    h2 { color: #6750A4; }                 /* purple small headings */
+    h1 { font-size: 42px; }
+
+    /* ---- Header, menu and footer ---- */
+    header { background: #6B4226; color: #FFF3E6; padding: 16px 30px; font-size: 28px; font-weight: bold; }
+    nav { padding: 16px 30px; }
+    nav a {
+      display: inline-block;
+      background: #FFF3E6;
+      color: #2B1A10;
+      border: 3px solid #2B1A10;
+      border-radius: 10px;
+      padding: 6px 14px;
+      margin: 0 8px 8px 0;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 3px 3px 0 #2B1A10;
+    }
+    nav a.current { background: #E67E22; color: #2B1A10; }   /* the page you are on */
+    footer { background: #6B4226; color: #FFF3E6; padding: 24px 30px; }
+    footer p { margin: 0 0 6px; }
+
+    /* ---- Main area ---- */
+    main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+    .button {
+      display: inline-block;
+      background: #E67E22;   /* orange */
+      color: #2B1A10;
+      font-weight: bold;
+      text-decoration: none;
+      border: 4px solid #2B1A10;
+      border-radius: 14px;
+      padding: 12px 26px;
+      box-shadow: 5px 5px 0 #2B1A10;
+    }
+
+    /* ---- Coloured cards (home page) ---- */
+    .cards { display: flex; flex-wrap: wrap; gap: 20px; margin: 30px 0; }
+    .card {
+      flex: 1;
+      min-width: 220px;
+      padding: 40px 16px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+      border: 4px solid #2B1A10;
+      border-radius: 16px;
+      box-shadow: 6px 6px 0 #2B1A10;
+    }
+
+    /* ---- Cream boxes ---- */
+    .box {
+      background: #FFF3E6;
+      border: 4px solid #2B1A10;
+      border-radius: 16px;
+      box-shadow: 6px 6px 0 #2B1A10;
+      margin-bottom: 30px;
+      overflow: hidden;
+    }
+    .box-top { color: white; padding: 14px 20px; font-size: 26px; font-weight: bold; }
+    .box-body { padding: 16px 20px; }
+    .box-body ul { margin: 0 0 12px; padding-left: 20px; }
+    .box-body p { margin: 0; }
+    .info { padding: 16px 20px; background: #EEEAF8; }   /* soft lavender */
+
+    /* ---- Colours for the cards (from the palette) ---- */
+    .warm   { background: #6B4226; }                    /* warm brown */
+    .purple { background: #6750A4; }                    /* purple */
+    .dark   { background: #2B1A10; }                    /* dark brown */
+    .orange { background: #E67E22; color: #2B1A10; }    /* orange needs dark text */
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER: the website name -->
+  <header>The Cartoon Attic</header>
+
+  <!-- MENU: links between the two pages -->
+  <nav>
+    <a href="index.html" class="current">Home</a>
+    <a href="cartoon_profiles.html">Cartoon Profiles</a>
+  </nav>
+
+  <!-- Header image -->
+  <img src="C:\Users\rameen fatima\OneDrive\Documents\ICT_PROJECT\images\WhatsApp Image 2026-12-17 at 9.16.20 PM.jpg" alt="Cartoon Attic" style="width:100%; display:block;">
+
+  <main>
+    <!-- Welcome text and a button to the second page -->
+    <h1>Welcome to the Cartoon Attic</h1>
+    <p>Dig through the boxes for the cartoons you grew up with, and a few you forgot.</p>
+
+    <a class="button" href="cartoon_profiles.html">Meet the Cartoon Profiles</a>
+
+    <!-- Two info boxes -->
+    <div class="box info">
+      <h2>Which cartoon was it?</h2>
+      <p>Read a profile and spot the show from your childhood.</p>
+    </div>
+    
+    <div class="box info">
+      <h2>Meet the characters</h2>
+      <p>See the main characters and why people still remember them.</p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>The Cartoon Attic</strong>,made by Ayesha Tariq, Areesh Ul Eman and Rameen Fatima.</p>
+  </footer>
+
+</body>
+</html>
