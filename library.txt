@@ -86,7 +86,7 @@
   </header>
 
   <main>
-    <h1 class="page-title">Cartoon Library</h1>
+    <h1 class="page-title">Welcome to the Cartoon Library</h1>
     <p class="intro">Browse classic and lesser-known cartoons kept safe in our attic.</p>
     <section class="grid" aria-label="Cartoon library">
       <article class="card">
