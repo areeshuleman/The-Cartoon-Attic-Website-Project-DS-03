@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fun Facts | The Cartoon Attic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brown:#6B4226; --cream:#FFF3E6; --orange:#E67E22;
+      --dark:#2B1A10; --purple:#6750A4; --lavender:#EEEAF8;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Nunito","Open Sans",Arial,sans-serif; font-size:16px; line-height:1.6; color:var(--dark); background:var(--cream); }
+    h1,h2,h3,.logo,nav a,.btn { font-family:"Fredoka","Baloo",Arial,sans-serif; font-weight:700; }
+    a { color:var(--purple); }
+
+    /* Shared header + navigation */
+    header { background:var(--brown); color:#fff; padding:20px 24px 0; text-align:center; border-bottom:5px solid var(--orange); }
+    .logo { font-size:32px; letter-spacing:2px; text-transform:uppercase; text-decoration:none; color:#fff; display:inline-block; }
+    .tagline { font-size:16px; color:var(--cream); margin-top:2px; }
+    nav { display:flex; flex-wrap:nowrap; justify-content:center; gap:4px; margin-top:16px; padding-bottom:12px; }
+    nav a { color:#fff; text-decoration:none; font-size:15px; text-transform:uppercase; white-space:nowrap; padding:10px 12px; border-radius:30px; }
+    nav a:hover { background:rgba(255,255,255,.18); }
+    nav a.active { background:var(--orange); color:#fff; }
+
+    main { max-width:1100px; margin:0 auto; padding:36px 24px 48px; }
+    .page-title { font-size:32px; color:var(--brown); text-align:center; }
+    .intro { max-width:720px; margin:8px auto 32px; text-align:center; }
+    h2 { font-size:24px; color:var(--brown); }
+    h3 { font-size:20px; color:var(--purple); }
+
+    /* Tags */
+    .tags { display:flex; flex-wrap:wrap; gap:6px; }
+    .tag { background:var(--lavender); color:var(--purple); font-weight:700; font-size:14px; padding:2px 12px; border-radius:20px; }
+    .tag.era { background:var(--orange); color:#fff; }
+
+    /* Cartoon sections (same layout as Classic Shows) */
+    .show { display:grid; grid-template-columns:minmax(260px,5fr) 7fr; gap:28px; align-items:center; background:#fff; border:2px solid var(--brown); border-radius:16px; padding:24px; margin-bottom:28px; box-shadow:0 4px 0 var(--brown); }
+    .show:nth-of-type(even) { grid-template-columns:7fr minmax(260px,5fr); }
+    .show:nth-of-type(even) img { order:2; }
+    .show img { width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; object-position:center top; border-radius:12px; border:3px solid var(--brown); background:var(--lavender); }
+    .show .text { display:flex; flex-direction:column; gap:10px; }
+    .show ul { margin-left:20px; }
+    .show li { margin-bottom:8px; }
+    .show li strong { color:var(--purple); }
+
+    /* Facts page only */
+    .jump { justify-content:center; margin-bottom:32px; }
+    .jump a { text-decoration:none; }
+    .jump a:hover { background:var(--orange); color:#fff; }
+    .closing { text-align:center; padding:12px 0; }
+
+    /* Shared footer */
+    footer { background:var(--dark); color:var(--cream); text-align:center; padding:28px 24px; font-size:16px; }
+    footer a { color:#fff; margin:0 8px; }
+    footer p { margin-top:8px; }
+    .footer-top { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; max-width:1100px; margin:0 auto; }
+    .footer-top .home-btn { justify-self:start; margin:0; background:var(--orange); color:#fff; font-family:"Fredoka",Arial,sans-serif; font-weight:700; text-transform:uppercase; text-decoration:none; padding:10px 20px; border-radius:30px; }
+    .footer-top .home-btn:hover { background:var(--brown); }
+
+    @media (max-width:720px) {
+      .logo { font-size:28px; } .page-title { font-size:28px; }
+      nav { justify-content:flex-start; overflow-x:auto; }
+      .show, .show:nth-of-type(even) { grid-template-columns:1fr; }
+      .show:nth-of-type(even) img { order:0; }
+      .show img { max-width:420px; margin:0 auto; }
+      .footer-top { grid-template-columns:1fr; justify-items:center; gap:10px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Shared header (same on all pages) -->
+  <header>
+    <a class="logo" href="index.html">The Cartoon Attic</a>
+    <p class="tagline">A little attic full of big memories</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="library.html">Cartoon Library</a>
+      <a href="characters.html">Characters</a>
+      <a href="shows.html">Classic Shows</a>
+      <a href="facts.html" class="active">Facts</a>
+      <a href="channel.html">Channels</a>
+      <a href="contact.html">About &amp; Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Fun Facts</h1>
+    <p class="intro">Think you know your favourite cartoons? Step inside the attic and discover surprising facts about the characters and shows we grew up loving.</p>
+
+    <!-- Jump links -->
+    <div class="tags jump">
+      <a class="tag" href="#tom-jerry">Tom &amp; Jerry</a>
+      <a class="tag" href="#mr-bean">Mr. Bean</a>
+      <a class="tag" href="#ben-10">Ben 10</a>
+      <a class="tag" href="#oggy">Oggy</a>
+      <a class="tag" href="#scooby">Scooby-Doo</a>
+    </div>
+
+    <!-- 01. Tom & Jerry -->
+    <section class="show" id="tom-jerry">
+      <img src="tom.jpg" alt="Tom the cat and Jerry the mouse">
+      <div class="text">
+        <h2>Tom &amp; Jerry</h2>
+        <div class="tags"><span class="tag era">Debut: 1940</span></div>
+        <ul>
+          <li><strong>Seven Oscar Awards:</strong> Tom and Jerry theatrical cartoons won seven Academy Awards for Best Animated Short Film.</li>
+          <li><strong>They had different names:</strong> In their debut, Tom was called Jasper. The mouse was called Jinx in production information.</li>
+          <li><strong>Co-creator voiced Tom's screams:</strong> Tom and Jerry co-creator William Hanna recorded most of Tom's famous screams, yelps, and laughs himself.</li>
+          <li><strong>Hidden bond:</strong> Despite all the fighting, Tom and Jerry are actually best friends who only pretend to hate each other.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02. Mr. Bean -->
+    <section class="show" id="mr-bean">
+      <img src="bean.jpg" alt="Mr Bean animated series promotional artwork">
+      <div class="text">
+        <h2>Mr. Bean</h2>
+        <div class="tags"><span class="tag era">Live-action series: 1990</span></div>
+        <ul>
+          <li><strong>Almost no talking:</strong> Mr. Bean rarely speaks. His expressions, gestures and funny actions make his comedy understandable around the world.</li>
+          <li><strong>His best friend is Teddy:</strong> Mr. Bean's little brown teddy bear is named Teddy, and Bean often treats him like a real friend.</li>
+          <li><strong>A very recognisable car:</strong> Mr. Bean is famous for driving a small lime-green Mini with a black bonnet.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 03. Ben 10 -->
+    <section class="show" id="ben-10">
+      <img src="ben.jpg" alt="Ben 10 alien transformation promotional artwork">
+      <div class="text">
+        <h2>Ben 10</h2>
+        <div class="tags"><span class="tag era">Original series: 2005</span></div>
+        <ul>
+          <li><strong>The mysterious Omnitrix:</strong> Ben discovers an alien watch called the Omnitrix, which allows him to transform into different alien heroes.</li>
+          <li><strong>Ten alien forms at the start:</strong> In the original story, the Omnitrix first gives Ben access to ten different alien forms.</li>
+          <li><strong>Ben's name:</strong> Ben's full name is Benjamin Kirby Tennyson, with "Kirby" honoring legendary comic artist Jack Kirby.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 04. Oggy -->
+    <section class="show" id="oggy">
+      <img src="oggy.jpg" alt="Oggy and the Cockroaches characters">
+      <div class="text">
+        <h2>Oggy &amp; the Cockroaches</h2>
+        <div class="tags"><span class="tag era">First aired: 1998</span></div>
+        <ul>
+          <li><strong>A French cartoon:</strong> Oggy and the Cockroaches is an animated comedy series created in France.</li>
+          <li><strong>Meet the three troublemakers:</strong> The mischievous cockroaches are named Joey, Dee Dee and Marky.</li>
+          <li><strong>Secret best friends:</strong> Oggy and the cockroaches can't live without each other. Whenever they leave, Oggy misses their chaos, and they always team up to protect him from real threats!</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 05. Scooby-Doo -->
+    <section class="show" id="scooby">
+      <img src="doo.jpg" alt="Scooby-Doo the Great Dane">
+      <div class="text">
+        <h2>Scooby-Doo</h2>
+        <div class="tags"><span class="tag era">First appeared: 1969</span></div>
+        <ul>
+          <li><strong>Rock-band pitch:</strong> The show was originally conceived around a rock band of teens and a bongo-playing dog named "Too Much".</li>
+          <li><strong>A name inspired by a song:</strong> The name was inspired by the "doo-be-doo-be-doo" phrase in Frank Sinatra's song <em>Strangers in the Night</em>.</li>
+          <li><strong>The voice actors swapped roles:</strong> Casey Kasem actually read for Fred and Frank Welker read for Shaggy.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Closing message -->
+    <div class="closing">
+      <h2>Which cartoon is your favourite?</h2>
+      <p>Every cartoon has a story worth remembering. Keep exploring The Cartoon Attic and revisit your childhood favourites.</p>
+    </div>
+  </main>
+
+  <!-- Shared footer (same on all pages) -->
+  <footer>
+    <div class="footer-top">
+      <a class="home-btn" href="index.html">Back to Home</a>
+      <a href="contact.html">Contact</a>
+      <span></span>
+    </div>
+    <p>Email: <a href="mailto:hello@cartoonattic.example">hello@cartoonattic.example</a></p>
+    <p>The Cartoon Attic project made by Ayesha Tariq, Arresh ul Eman and Rameen Fatima</p>
+  </footer>
+</body>
+</html>
