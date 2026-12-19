@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Cartoon Attic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brown:#6B4226; --cream:#FFF3E6; --orange:#E67E22;
+      --dark:#2B1A10; --purple:#6750A4; --lavender:#EEEAF8;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Nunito","Open Sans",Arial,sans-serif; font-size:16px; line-height:1.6; color:var(--dark); background:var(--cream); }
+    h1,h2,h3,.logo,nav a,.btn { font-family:"Fredoka","Baloo",Arial,sans-serif; font-weight:700; }
+    a { color:var(--purple); }
+
+    /* Shared header + navigation */
+    header { background:var(--brown); color:#fff; padding:20px 24px 0; text-align:center; border-bottom:5px solid var(--orange); }
+    .logo { font-size:32px; letter-spacing:2px; text-transform:uppercase; text-decoration:none; color:#fff; display:inline-block; }
+    .tagline { font-size:16px; color:var(--cream); margin-top:2px; }
+    nav { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin-top:16px; padding-bottom:12px; }
+    nav a { color:#fff; text-decoration:none; font-size:16px; text-transform:uppercase; padding:10px 16px; border-radius:30px; }
+    nav a:hover { background:rgba(255,255,255,.18); }
+    nav a.active { background:var(--orange); color:#fff; }
+
+    main { max-width:1100px; margin:0 auto; padding:36px 24px 48px; }
+    .page-title { font-size:32px; color:var(--brown); text-align:center; }
+    .intro { max-width:720px; margin:8px auto 32px; text-align:center; }
+    h2 { font-size:24px; color:var(--brown); }
+    h3 { font-size:20px; color:var(--purple); }
+
+    /* Library grid */
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:24px; }
+    .card { background:#fff; border:2px solid var(--brown); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 4px 0 var(--brown); }
+    .card img { width:100%; height:240px; object-fit:cover; object-position:center top; display:block; background:var(--lavender); }
+    .card .info { padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; }
+    .lines p { margin-bottom:4px; }
+    .lines b { color:var(--purple); }
+    .tags { display:flex; flex-wrap:wrap; gap:6px; }
+    .tag { background:var(--lavender); color:var(--purple); font-weight:700; font-size:14px; padding:2px 12px; border-radius:20px; }
+    .tag.era { background:var(--orange); color:#fff; }
+
+    /* Classic shows */
+    .show { display:grid; grid-template-columns:minmax(260px,5fr) 7fr; gap:28px; align-items:center; background:#fff; border:2px solid var(--brown); border-radius:16px; padding:24px; margin-bottom:28px; box-shadow:0 4px 0 var(--brown); }
+    .show:nth-of-type(even) { grid-template-columns:7fr minmax(260px,5fr); }
+    .show:nth-of-type(even) img { order:2; }
+    .show img { width:100%; height:340px; object-fit:cover; object-position:center top; border-radius:12px; border:3px solid var(--brown); background:var(--lavender); }
+    .show .text { display:flex; flex-direction:column; gap:10px; }
+    .show ul { margin-left:20px; }
+    .show li { margin-bottom:4px; }
+    .why { background:var(--lavender); border-radius:12px; padding:12px 16px; }
+    .why strong { color:var(--purple); }
+
+    .btn-row { text-align:center; margin-top:36px; }
+    .btn { display:inline-block; background:var(--orange); color:#fff; text-decoration:none; font-size:20px; padding:14px 32px; border-radius:40px; min-height:48px; margin:6px; }
+    .btn:hover { background:var(--brown); }
+
+    /* Shared footer */
+    footer { background:var(--dark); color:var(--cream); text-align:center; padding:28px 24px; font-size:16px; }
+    footer a { color:#fff; margin:0 8px; }
+    footer p { margin-top:8px; }
+
+    @media (max-width:720px) {
+      .logo { font-size:28px; } .page-title { font-size:28px; }
+      .show, .show:nth-of-type(even) { grid-template-columns:1fr; }
+      .show:nth-of-type(even) img { order:0; }
+      .show img { height:260px; }
+    }
+
+    /* Cartoon profiles: one wide box per cartoon, characters in a row */
+    .profiles { display:flex; flex-direction:column; gap:28px; }
+    .profile { background:#fff; border:2px solid var(--brown); border-radius:16px; overflow:hidden; box-shadow:0 4px 0 var(--brown); }
+    .profile-top { background:var(--brown); padding:12px 22px; display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; }
+    .profile-top h2 { color:#fff; font-size:24px; }
+    .profile-body { padding:18px 22px 22px; }
+    .profile-body .lines { display:flex; flex-wrap:wrap; gap:4px 28px; margin-bottom:16px; }
+    .profile-body .lines p { margin-bottom:0; }
+    .faces { display:flex; flex-wrap:wrap; gap:20px; }
+    .faces figure { margin:0; width:110px; text-align:center; }
+    .faces img { display:block; width:110px; height:110px; object-fit:cover; background:var(--lavender); border:3px solid var(--brown); border-radius:12px; }
+    .faces figcaption { font-size:15px; font-weight:700; line-height:1.25; margin-top:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">The Cartoon Attic</a>
+    <p class="tagline">A little attic full of big memories</p>
+    <nav aria-label="Main menu">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="library.html">Cartoon Library</a>
+        <a href="characters.html">Characters</a>
+        <a href="shows.html">Classic Shows</a>
+        <a href="facts.html">Facts</a>
+        <a href="channel.html">Channels</a>
+        <a href="contact.html">About & Contact</a>
+    </nav>
+  </header>
+
+   <img src="images/WhatsApp Image 2026-12-17 at 9.16.20 PM.jpeg" alt="A dusty attic with boxes of cartoons" style="width:100%; max-height:400px; object-fit:cover; object-position:center top; display:block; background:var(--lavender);">
+
+  <main>
+    <h1 class="page-title">Welcome to the Cartoon Attic</h1>
+    <p class="intro">Dig through the boxes of cartoons you grew up with, and a few you forgot.</p>
+
+    <section class="grid" aria-label="Featured cartoons">
+      <article class="card">
+        <div class="profile-top">
+          <h2>Which cartoon was it?</h2>
+          <div class="tags"></div>
+        </div>
+        <div class="profile-body">
+          <div class="lines"><p><b>Read a profile and spot the show from your childhood!</b></p></div>
+          
+          </div>
+        </div>
+        </article>
+      <article class="card">
+        <div class="profile-top">
+          <h2>Meet the Characters</h2>
+          <div class="tags"></div>
+        </div>
+        <div class="profile-body">
+          <div class="lines"><p><b>See the iconic characters and why people still remember them!</b></p></div>
+          
+        </div>
+      </article>
+      <article class="card">
+        <div class="profile-top">
+          <h2>A trip to old memories</h2>
+          <div class="tags"></div>
+        </div>
+        <div class="profile-body">
+          <div class="lines"><p><b>Revisit your favourite cartoons and relive those nostalgic moments!</b></p></div>
+          
+        </div>
+      </article>
+    </section>
+
+    <div class="why" style="max-width:720px; margin:32px auto 0; text-align:center;">
+      <p><strong>Not sure where to start?</strong> Browse the library, meet the characters, or read about the classic shows.</p>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="library.html">Browse the Library</a>
+      <a class="btn" href="characters.html">Meet the Characters</a>
+      <a class="btn" href="shows.html">Classic Shows</a>
+    </div>
+  </main>
+
+  <footer>
+    <p><a href="contact.html">Contact</a></p>
+    <p>Email: <a href="mailto:hello@cartoonattic.example">hello@cartoonattic.example</a></p>
+    <p>The Cartoon Attic project made by Ayesha Tariq, Arresh ul Eman and Rameen Fatima</p>
+  </footer>
+</body>
+</html>
