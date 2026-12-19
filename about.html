@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About &amp; Contact | The Cartoon Attic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brown:#6B4226; --cream:#FFF3E6; --orange:#E67E22;
+      --dark:#2B1A10; --purple:#6750A4; --lavender:#EEEAF8;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Nunito","Open Sans",Arial,sans-serif; font-size:16px; line-height:1.6; color:var(--dark); background:var(--cream); }
+    h1,h2,h3,.logo,nav a,.btn { font-family:"Fredoka","Baloo",Arial,sans-serif; font-weight:700; }
+    a { color:var(--purple); }
+
+    /* Shared header + navigation */
+    header { background:var(--brown); color:#fff; padding:20px 24px 0; text-align:center; border-bottom:5px solid var(--orange); }
+    .logo { font-size:32px; letter-spacing:2px; text-transform:uppercase; text-decoration:none; color:#fff; display:inline-block; }
+    .tagline { font-size:16px; color:var(--cream); margin-top:2px; }
+    nav { display:flex; flex-wrap:nowrap; justify-content:center; gap:4px; margin-top:16px; padding-bottom:12px; }
+    nav a { color:#fff; text-decoration:none; font-size:15px; text-transform:uppercase; white-space:nowrap; padding:10px 12px; border-radius:30px; }
+    nav a:hover { background:rgba(255,255,255,.18); }
+    nav a.active { background:var(--orange); color:#fff; }
+
+    main { max-width:1100px; margin:0 auto; padding:36px 24px 48px; }
+    .page-title { font-size:32px; color:var(--brown); text-align:center; }
+    .intro { max-width:720px; margin:8px auto 32px; text-align:center; }
+    h2 { font-size:24px; color:var(--brown); }
+
+    /* Tags (same as other pages) */
+    .tags { display:flex; flex-wrap:wrap; gap:6px; }
+    .tag { background:var(--lavender); color:var(--purple); font-weight:700; font-size:14px; padding:2px 12px; border-radius:20px; }
+    .tag.era { background:var(--orange); color:#fff; }
+
+    /* Cards (same style as Classic Shows / Facts) */
+    .card { background:#fff; border:2px solid var(--brown); border-radius:16px; padding:24px; margin-bottom:28px; box-shadow:0 4px 0 var(--brown); display:flex; flex-direction:column; gap:10px; }
+    .group { background:var(--lavender); border:2px solid var(--brown); border-radius:16px; padding:24px; margin-bottom:28px; }
+    .group p { margin-bottom:8px; }
+    .group ul { margin-left:22px; }
+
+    .two-col { display:grid; grid-template-columns:5fr 7fr; gap:28px; align-items:start; }
+    .two-col p { margin-bottom:8px; }
+
+    form { display:flex; flex-direction:column; gap:12px; }
+    label { font-weight:700; color:var(--brown); }
+    input, textarea { width:100%; font-family:"Nunito",Arial,sans-serif; font-size:16px; color:var(--dark); padding:10px 14px; border:2px solid var(--brown); border-radius:12px; background:var(--cream); margin-top:4px; }
+    input:focus, textarea:focus, button:focus-visible { outline:3px solid var(--purple); outline-offset:2px; }
+    textarea { min-height:120px; resize:vertical; }
+    button.btn { align-self:flex-start; background:var(--orange); color:#fff; font-size:18px; padding:12px 28px; border:0; border-radius:40px; cursor:pointer; }
+    button.btn:hover { background:var(--brown); }
+
+    /* Shared footer */
+    footer { background:var(--dark); color:var(--cream); text-align:center; padding:28px 24px; font-size:16px; }
+    footer a { color:#fff; margin:0 8px; }
+    footer p { margin-top:8px; }
+    .footer-top { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; max-width:1100px; margin:0 auto; }
+    .footer-top .home-btn { justify-self:start; margin:0; background:var(--orange); color:#fff; font-family:"Fredoka",Arial,sans-serif; font-weight:700; text-transform:uppercase; text-decoration:none; padding:10px 20px; border-radius:30px; }
+    .footer-top .home-btn:hover { background:var(--brown); }
+
+    @media (max-width:720px) {
+      .logo { font-size:28px; } .page-title { font-size:28px; }
+      nav { justify-content:flex-start; overflow-x:auto; }
+      .two-col { grid-template-columns:1fr; }
+      .footer-top { grid-template-columns:1fr; justify-items:center; gap:10px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Shared header (same on all pages) -->
+  <header>
+    <a class="logo" href="index.html">The Cartoon Attic</a>
+    <p class="tagline">A little attic full of big memories</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="library.html">Cartoon Library</a>
+      <a href="characters.html">Characters</a>
+      <a href="shows.html">Classic Shows</a>
+      <a href="facts.html">Facts</a>
+      <a href="channel.html">Channels</a>
+      <a href="contact.html" class="active">About &amp; Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">About &amp; Contact</h1>
+    <p class="intro">Who we are, why we made this website, and how you can reach us.</p>
+
+    <!-- About the website -->
+    <section class="card" id="about">
+      <h2>About Us</h2>
+      <div class="tags"><span class="tag era">Our purpose</span></div>
+      <p>The Cartoon Attic is a website about classic cartoons. It collects characters, shows, fun facts and channels in one place, so anyone who grew up with these cartoons can come back and enjoy them again.</p>
+      <p>We made it for children, for teenagers who love animation, and for parents who want to share their favourite cartoons with the next generation.</p>
+    </section>
+
+    <!-- Group details -->
+    <section class="group" id="group">
+      <h2>Our Group</h2>
+      <p>The Cartoon Attic is a group project for the Applications of ICT course at the Institute of Space Technology, made by:</p>
+      <ul>
+        <li>Ayesha Tariq</li>
+        <li>Areesh ul Eman</li>
+        <li>Rameen Fatima</li>
+      </ul>
+    </section>
+
+    <!-- Contact / feedback -->
+    <section class="card" id="contact">
+      <h2>Contact &amp; Feedback</h2>
+      <div class="tags"><span class="tag era">We'd love to hear from you</span></div>
+      <div class="two-col">
+        <div>
+          <p>Found a mistake or want to suggest a cartoon? Send us a message.</p>
+          <p>Email: <a href="mailto:hello@cartoonattic.example">hello@cartoonattic.example</a></p>
+        </div>
+        <form action="mailto:hello@cartoonattic.example" method="post" enctype="text/plain">
+          <label for="name">Your name
+            <input type="text" id="name" name="name" required>
+          </label>
+          <label for="email">Your email
+            <input type="email" id="email" name="email" required>
+          </label>
+          <label for="message">Message
+            <textarea id="message" name="message" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+<div class="btn-row" style="text-align:center;">
+  <a class="btn" href="index.html" style="display:inline-block; background:#E67E22; color:#fff; text-decoration:none; font-family:'Fredoka',Arial,sans-serif; font-weight:700; font-size:20px; padding:14px 32px; border-radius:40px;">Back to home</a>
+</div>
+  </main>
+
+  <!-- Shared footer (same on all pages) -->
+  <footer>
+    <div class="footer-top" style="display:flex; justify-content:center; align-items:center;">
+      <a href="contact.html">Contact</a>
+      <span></span>
+    </div>
+    <p>Email: <a href="mailto:hello@cartoonattic.example">hello@cartoonattic.example</a></p>
+    <p>The Cartoon Attic project made by Ayesha Tariq, Areesh ul Eman and Rameen Fatima</p>
+  </footer>
+</body>
+</html>
